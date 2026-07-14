@@ -1,0 +1,31 @@
+project:
+  name: Intelligent Drift Monitoring
+  version: 1.0.0
+
+monitoring:
+  drift_threshold: 0.20
+  retraining_threshold: 0.30
+  semantic_threshold: 0.25
+
+logging:
+  file: logs/project.log
+
+database:
+  pool_size: 5
+
+model:
+  save_path: models/
+
+drift:
+
+  ks_pvalue_threshold: 0.05
+
+  psi_threshold: 0.20
+
+  chi_square_pvalue_threshold: 0.05
+
+  severity:
+
+    low: 0.30
+
+    medium: 0.70
